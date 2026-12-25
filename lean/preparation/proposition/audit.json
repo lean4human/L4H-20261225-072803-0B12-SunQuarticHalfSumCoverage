@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Input one and its unique witness are included. Index zero is only the list offset, and exponent zero contributes one.",
+      "clause": "domain",
+      "conclusion": "The proposed target gives a witness for every positive input, which expresses positivity of the counting function.",
+      "definitions": "The right-associated product has exactly four fields, each of type Nat, hence all four entries are nonnegative.",
+      "dependencies": "The canonical target compiles with Mathlib.Init and uses natural powers, natural arithmetic, products and finite indexing.",
+      "hypotheses": "There are no extra hypotheses. Inputs are the positive indices specified in the source and the variables are natural numbers.",
+      "nonvacuity": "At input one the doubled equation is satisfied by first and second coordinates zero, third coordinate one and exponent zero.",
+      "quantifiers": "The target universally quantifies positive natural inputs and permits a separate existential tuple for each input.",
+      "scope_and_credit": "Zhi-Wei Sun is credited as the proposer in the frozen OEIS revision. The cited partial results have finite ranges or additional premises.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one and its unique witness are included. Index zero is only the list offset, and exponent zero contributes one.",
+      "clause": "order",
+      "conclusion": "The proposed target gives a witness for every positive input, which expresses positivity of the counting function.",
+      "definitions": "Lean destructures one tuple into four distinct positional entries. The exponent positions and square positions are preserved.",
+      "dependencies": "The canonical target compiles with Mathlib.Init and uses natural powers, natural arithmetic, products and finite indexing.",
+      "hypotheses": "There are no extra hypotheses. Inputs are the positive indices specified in the source and the variables are natural numbers.",
+      "nonvacuity": "At input one the doubled equation is satisfied by first and second coordinates zero, third coordinate one and exponent zero.",
+      "quantifiers": "The target universally quantifies positive natural inputs and permits a separate existential tuple for each input.",
+      "scope_and_credit": "Zhi-Wei Sun is credited as the proposer in the frozen OEIS revision. The cited partial results have finite ranges or additional premises.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one and its unique witness are included. Index zero is only the list offset, and exponent zero contributes one.",
+      "clause": "twice",
+      "conclusion": "The proposed target gives a witness for every positive input, which expresses positivity of the counting function.",
+      "definitions": "Doubling the original exact rational identity gives the displayed natural-number equality, and that equality forces an even numerator.",
+      "dependencies": "The canonical target compiles with Mathlib.Init and uses natural powers, natural arithmetic, products and finite indexing.",
+      "hypotheses": "There are no extra hypotheses. Inputs are the positive indices specified in the source and the variables are natural numbers.",
+      "nonvacuity": "At input one the doubled equation is satisfied by first and second coordinates zero, third coordinate one and exponent zero.",
+      "quantifiers": "The target universally quantifies positive natural inputs and permits a separate existential tuple for each input.",
+      "scope_and_credit": "Zhi-Wei Sun is credited as the proposer in the frozen OEIS revision. The cited partial results have finite ranges or additional premises.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one and its unique witness are included. Index zero is only the list offset, and exponent zero contributes one.",
+      "clause": "positive",
+      "conclusion": "The proposed target gives a witness for every positive input, which expresses positivity of the counting function.",
+      "definitions": "The implication imposes positivity on every natural input and has no upper bound. It leaves zero outside the question.",
+      "dependencies": "The canonical target compiles with Mathlib.Init and uses natural powers, natural arithmetic, products and finite indexing.",
+      "hypotheses": "There are no extra hypotheses. Inputs are the positive indices specified in the source and the variables are natural numbers.",
+      "nonvacuity": "At input one the doubled equation is satisfied by first and second coordinates zero, third coordinate one and exponent zero.",
+      "quantifiers": "The target universally quantifies positive natural inputs and permits a separate existential tuple for each input.",
+      "scope_and_credit": "Zhi-Wei Sun is credited as the proposer in the frozen OEIS revision. The cited partial results have finite ranges or additional premises.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Input one and its unique witness are included. Index zero is only the list offset, and exponent zero contributes one.",
+      "clause": "exists",
+      "conclusion": "The proposed target gives a witness for every positive input, which expresses positivity of the counting function.",
+      "definitions": "Each of the four nonnegative coordinates is bounded at any fixed input by its increasing summand, so a witness is equivalent to a positive finite count.",
+      "dependencies": "The canonical target compiles with Mathlib.Init and uses natural powers, natural arithmetic, products and finite indexing.",
+      "hypotheses": "There are no extra hypotheses. Inputs are the positive indices specified in the source and the variables are natural numbers.",
+      "nonvacuity": "At input one the doubled equation is satisfied by first and second coordinates zero, third coordinate one and exponent zero.",
+      "quantifiers": "The target universally quantifies positive natural inputs and permits a separate existential tuple for each input.",
+      "scope_and_credit": "Zhi-Wei Sun is credited as the proposer in the frozen OEIS revision. The cited partial results have finite ranges or additional premises.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9f48386ba845c45122ef73fb840307f7db15be7a56d7a84fa87f002059b281f7",
+  "repository": "lean4human/L4H-20261225-072803-0B12-SunQuarticHalfSumCoverage",
+  "reviewer_operation": "site-review-U1oDOFLXukABCl32WSbjc9auOBSUdNhdFGAyv7tmo5I",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The checks jointly cover the four ordered natural coordinates, clearing the exact denominator, the unrestricted positive input range, and the finite-count interpretation of the required existential conclusion.",
+  "source_digest": "40be388a89e7836557a0d254f52e598347e602f4ee682df70cb9b82ea97aa9bd",
+  "target_id": "proposition"
+}
