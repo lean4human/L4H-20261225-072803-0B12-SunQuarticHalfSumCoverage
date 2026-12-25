@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-072803-0B12-SunQuarticHalfSumCoverage",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f8977df223ca9bab0db9a9aca01cd53194808b266afb10873ce73388df3d5147",
+      "source": {
+        "revision": "5f547340fdcf9ec69d88327acb3a24c946afc5ae",
+        "path": "README.md",
+        "sha256": "40be388a89e7836557a0d254f52e598347e602f4ee682df70cb9b82ea97aa9bd",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349661, revision sixty-eight, lines five and six, definition and positivity conjecture.",
+        "prior_credit": "Zhi-Wei Sun supplied the table and posed the conjecture. Jakeybakeypants recorded the doubled equation. Smaran Reddy Damugatla reported finite computations. The formal results by teeverc and para1lel establish existence on finite ranges. For larger inputs, mrcoven94 split the remaining cases. In both branches josephabickel supplied witnesses on an initial interval. KoaOkano registered both results in Open Math Agents."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $a(n)$ count the ordered quadruples $(x,y,z,w)$ of nonnegative integers satisfying\n$$n=x^4+y^2+\\frac{z^2+4^w}{2}.$$\n\nIs $a(n)>0$ for every positive integer $n$?",
+          "title": "A fourth power and half the sum of a square and a power of four",
+          "value": "Universal coverage would refine the four-square theorem by prescribing a fourth power and restricting two of the remaining bases."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，令 $a(n)$ 表示满足下式的非负整数有序四元组 $(x,y,z,w)$ 的个数。\n$$n=x^4+y^2+\\frac{z^2+4^w}{2}.$$\n\n是否每个正整数 $n$ 都满足 $a(n)>0$？",
+          "title": "含四次幂和四的幂的正整数表示",
+          "value": "若每个正整数都有此表示，四平方定理中的一项可以指定为四次幂，另外两项的底数也能受到限制。"
+        }
+      }
+    }
+  }
 }
