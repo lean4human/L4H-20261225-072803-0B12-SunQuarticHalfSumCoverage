@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "f8977df223ca9bab0db9a9aca01cd53194808b266afb10873ce73388df3d5147",
-      "source": {
-        "revision": "5f547340fdcf9ec69d88327acb3a24c946afc5ae",
-        "path": "README.md",
-        "sha256": "40be388a89e7836557a0d254f52e598347e602f4ee682df70cb9b82ea97aa9bd",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A349661, revision sixty-eight, lines five and six, definition and positivity conjecture.",
-        "prior_credit": "Zhi-Wei Sun supplied the table and posed the conjecture. Jakeybakeypants recorded the doubled equation. Smaran Reddy Damugatla reported finite computations. The formal results by teeverc and para1lel establish existence on finite ranges. For larger inputs, mrcoven94 split the remaining cases. In both branches josephabickel supplied witnesses on an initial interval. KoaOkano registered both results in Open Math Agents."
-      },
       "reading": {
         "en": {
           "statement": "For each positive integer $n$, let $a(n)$ count the ordered quadruples $(x,y,z,w)$ of nonnegative integers satisfying\n$$n=x^4+y^2+\\frac{z^2+4^w}{2}.$$\n\nIs $a(n)>0$ for every positive integer $n$?",
@@ -35,7 +23,43 @@
           "title": "含四次幂和四的幂的正整数表示",
           "value": "若每个正整数都有此表示，四平方定理中的一项可以指定为四次幂，另外两项的底数也能受到限制。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "There is no upper bound. Zero is excluded as an input.",
+        "correspondence": {
+          "conclusion": "At least one quadruple gives that integer.",
+          "correspondence": "Clearing the denominator by doubling both sides preserves the rational equality and forces an even numerator. There is no rounded division. Raising four to exponent zero gives one. Each variable is bounded at a fixed input since all the summands are nonnegative and each term grows with its own variable. Existence is equivalent to positivity of the finite count.",
+          "definitions": "All four variables range independently over the nonnegative integers, including zero for the exponent. Count ordered quadruples.",
+          "hypotheses": "Any positive integer.",
+          "reviewer": "site-review-U1oDOFLXukABCl32WSbjc9auOBSUdNhdFGAyv7tmo5I",
+          "scope": "There is no upper bound. Zero is excluded as an input.",
+          "source_statement": "For each positive integer $n$, let $a(n)$ count the ordered quadruples $(x,y,z,w)$ of nonnegative integers satisfying\n$$n=x^4+y^2+\\frac{z^2+4^w}{2}.$$\n\nIs $a(n)>0$ for every positive integer $n$?"
+        },
+        "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+        "domains": "All four variables range independently over the nonnegative integers, including zero for the exponent. Count ordered quadruples.",
+        "evidence": {
+          "audit_sha256": "d5cffb3d2ec568c2d3d8bbae9293baa7c6c6f00701d6b1286ac99fcb8bb3b35d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9f48386ba845c45122ef73fb840307f7db15be7a56d7a84fa87f002059b281f7"
+        },
+        "nonvacuity": "Input one has the tuple with first two entries zero, third entry one and exponent zero.",
+        "preparer": "site-publication-5f547340fdcf9ec69d88327acb3a24c946afc5ae",
+        "reviewer": "site-review-U1oDOFLXukABCl32WSbjc9auOBSUdNhdFGAyv7tmo5I",
+        "source_sha256": "40be388a89e7836557a0d254f52e598347e602f4ee682df70cb9b82ea97aa9bd",
+        "target_digest": "f8977df223ca9bab0db9a9aca01cd53194808b266afb10873ce73388df3d5147"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349661, revision sixty-eight, lines five and six, definition and positivity conjecture.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun supplied the table and posed the conjecture. Jakeybakeypants recorded the doubled equation. Smaran Reddy Damugatla reported finite computations. The formal results by teeverc and para1lel establish existence on finite ranges. For larger inputs, mrcoven94 split the remaining cases. In both branches josephabickel supplied witnesses on an initial interval. KoaOkano registered both results in Open Math Agents.",
+        "revision": "5f547340fdcf9ec69d88327acb3a24c946afc5ae",
+        "sha256": "40be388a89e7836557a0d254f52e598347e602f4ee682df70cb9b82ea97aa9bd"
+      },
+      "state": "ready",
+      "target_digest": "f8977df223ca9bab0db9a9aca01cd53194808b266afb10873ce73388df3d5147"
     }
   }
 }
