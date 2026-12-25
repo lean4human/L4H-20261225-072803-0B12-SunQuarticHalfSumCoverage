@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "x,y,z,w nonnegative integers",
+      "id": "domain",
+      "lean_fragment": "t : Nat × Nat × Nat × Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x,y,z,w",
+      "id": "order",
+      "lean_fragment": "let (x, y, z, w) := t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x^4 + y^2 + (z^2 + 4^w)/2",
+      "id": "twice",
+      "lean_fragment": "2 * n = 2 * x ^ 4 + 2 * y ^ 2 + z ^ 2 + 4 ^ w",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for all n > 0",
+      "id": "positive",
+      "lean_fragment": "∀ n : Nat, 0 < n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) > 0",
+      "id": "exists",
+      "lean_fragment": "∃ t : Nat × Nat × Nat × Nat, sunHalfSum n t",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-5f547340fdcf9ec69d88327acb3a24c946afc5ae",
+  "reading": {
+    "en": {
+      "contribution": "Universal coverage would refine the four-square theorem by prescribing a fourth power and restricting two of the remaining bases.",
+      "credit": "Zhi-Wei Sun supplied the table and posed the conjecture. Jakeybakeypants recorded the doubled equation. Smaran Reddy Damugatla reported finite computations. The formal results by teeverc and para1lel establish existence on finite ranges. For larger inputs, mrcoven94 split the remaining cases. In both branches josephabickel supplied witnesses on an initial interval. KoaOkano registered both results in Open Math Agents.",
+      "motivation": "The last two summands of the corresponding four-square representation come from a pair of integers of the same parity.",
+      "statement": "For each positive integer $n$, let $a(n)$ count the ordered quadruples $(x,y,z,w)$ of nonnegative integers satisfying\n$$n=x^4+y^2+\\frac{z^2+4^w}{2}.$$\n\nIs $a(n)>0$ for every positive integer $n$?",
+      "title": "A fourth power and half the sum of a square and a power of four"
+    },
+    "zh": {
+      "contribution": "若每个正整数都有此表示，四平方定理中的一项可以指定为四次幂，另外两项的底数也能受到限制。",
+      "credit": "孙智伟给出数表并提出猜想。Jakeybakeypants 写出了等式两边同乘二的表述。Smaran Reddy Damugatla 报告了有限范围的计算结果。teeverc 和 para1lel 证明了有限范围内表示的存在性。mrcoven94 将余下的大数分成两类。josephabickel 给出了两类数在起始区间内的表示。KoaOkano 已在 Open Math Agents 登记这两项结果。",
+      "motivation": "把末项拆成两个平方时，用到的两个整数必须同奇偶。",
+      "statement": "对每个正整数 $n$，令 $a(n)$ 表示满足下式的非负整数有序四元组 $(x,y,z,w)$ 的个数。\n$$n=x^4+y^2+\\frac{z^2+4^w}{2}.$$\n\n是否每个正整数 $n$ 都满足 $a(n)>0$？",
+      "title": "含四次幂和四的幂的正整数表示"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-072803-0B12-SunQuarticHalfSumCoverage",
+  "review_scope": {
+    "boundary_cases": "There is no upper bound. Zero is excluded as an input.",
+    "correspondence": {
+      "conclusion": "At least one quadruple gives that integer.",
+      "correspondence": "Clearing the denominator by doubling both sides preserves the rational equality and forces an even numerator. There is no rounded division. Raising four to exponent zero gives one. Each variable is bounded at a fixed input since all the summands are nonnegative and each term grows with its own variable. Existence is equivalent to positivity of the finite count.",
+      "definitions": "All four variables range independently over the nonnegative integers, including zero for the exponent. Count ordered quadruples.",
+      "hypotheses": "Any positive integer.",
+      "reviewer": "site-review-U1oDOFLXukABCl32WSbjc9auOBSUdNhdFGAyv7tmo5I",
+      "scope": "There is no upper bound. Zero is excluded as an input.",
+      "source_statement": "For each positive integer $n$, let $a(n)$ count the ordered quadruples $(x,y,z,w)$ of nonnegative integers satisfying\n$$n=x^4+y^2+\\frac{z^2+4^w}{2}.$$\n\nIs $a(n)>0$ for every positive integer $n$?"
+    },
+    "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+    "domains": "All four variables range independently over the nonnegative integers, including zero for the exponent. Count ordered quadruples.",
+    "nonvacuity": "Input one has the tuple with first two entries zero, third entry one and exponent zero.",
+    "preparer": "site-publication-5f547340fdcf9ec69d88327acb3a24c946afc5ae",
+    "reviewer": "site-review-U1oDOFLXukABCl32WSbjc9auOBSUdNhdFGAyv7tmo5I",
+    "source_sha256": "40be388a89e7836557a0d254f52e598347e602f4ee682df70cb9b82ea97aa9bd",
+    "target_digest": "f8977df223ca9bab0db9a9aca01cd53194808b266afb10873ce73388df3d5147"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A349661, revision sixty-eight, lines five and six, definition and positivity conjecture.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun supplied the table and posed the conjecture. Jakeybakeypants recorded the doubled equation. Smaran Reddy Damugatla reported finite computations. The formal results by teeverc and para1lel establish existence on finite ranges. For larger inputs, mrcoven94 split the remaining cases. In both branches josephabickel supplied witnesses on an initial interval. KoaOkano registered both results in Open Math Agents.",
+    "revision": "5f547340fdcf9ec69d88327acb3a24c946afc5ae",
+    "sha256": "40be388a89e7836557a0d254f52e598347e602f4ee682df70cb9b82ea97aa9bd"
+  },
+  "source_digest": "40be388a89e7836557a0d254f52e598347e602f4ee682df70cb9b82ea97aa9bd",
+  "sources": {
+    "README.md": {
+      "sha256": "40be388a89e7836557a0d254f52e598347e602f4ee682df70cb9b82ea97aa9bd"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Init\n\ndef sunHalfSum (n : Nat) (t : Nat × Nat × Nat × Nat) : Prop :=\n  let (x, y, z, w) := t\n  2 * n = 2 * x ^ 4 + 2 * y ^ 2 + z ^ 2 + 4 ^ w\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : Nat, 0 < n → ∃ t : Nat × Nat × Nat × Nat, sunHalfSum n t\n",
+    "state": "preparing",
+    "target_digest": "f8977df223ca9bab0db9a9aca01cd53194808b266afb10873ce73388df3d5147"
+  },
+  "target_id": "proposition"
+}
